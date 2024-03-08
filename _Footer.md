@@ -1,1 +1,1 @@
-[Twitter : BonjourBenjamin](https://twitter.com/BenjaminA2mains)
+[![Static Badge](https://img.shields.io/badge/BenjaminA2mains-transparent?logo=twitter&logoColor=white&color=blue)](https://twitter.com/BenjaminA2mains)
