@@ -1,1 +1,1 @@
-[![Static Badge](https://img.shields.io/twitter/follow/BenjaminA2mains)](https://twitter.com/BenjaminA2mains)
+[![](https://img.shields.io/twitter/follow/BenjaminA2mains)](https://x.com/BenjaminA2mains)
