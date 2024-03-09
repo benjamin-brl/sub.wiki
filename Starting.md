@@ -5,6 +5,9 @@ SubModule is a Python module for convert and extract information about subtitle 
 This manual is a work in progress.
 
 # Support SubModule
+Come and add your piece to the edifice
+Follow me on Twitter
+Or buy me a manga [![](https://img.shields.io/badge/_-transparent?style=social&logo=buy-me-a-coffee)](https://www.buymeacoffee.com/benjaminbay)
 
 # FAQ
 ### Is the SubModule is even in development ?
