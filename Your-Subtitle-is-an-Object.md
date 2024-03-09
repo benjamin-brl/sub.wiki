@@ -72,12 +72,13 @@ for sub in subs:
 ```
 
 ### Get all information about subtitle with extras like language, size, and others.
-#### Use
+- Use
 ```py
 for sub in subs:
    infos = Subtitle.getSubInfos(sub)
 ```
-#### Return
+
+- Return
 ```json
 {
    "name": "exemple",
