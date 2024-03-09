@@ -35,9 +35,10 @@ for sub in Subtitle.subs:
 
 ## Getting information on the subtitle loaded
 ### Get script info about subtitle
-For getting the script info section about your subtitle, you need to 
+For getting the script info / styles / events (dialogues) section about your subtitle, you need to read the lines of the subtitle with `open()` and `readlines()`
 ```py
 for sub in subs:
+   lines = open(sub, "r").readlines()
    dialogues = Subtitle.getScriptInfos(lines)
 ```
 
