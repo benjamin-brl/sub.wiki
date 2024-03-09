@@ -56,7 +56,7 @@ for sub in subs:
    dialogues = Subtitle.getEvents(lines)
 ```
 #### Get Tags on a dialogue line
-You can use a method call `getTags()`, but is not appropriate to use it directly, cause is automatically used in the method `getEvents()`
+You can use a method call `getTags()`, but is not appropriate to use it directly, cause is automatically used in the method `getEvents()`.
 So if you want to use it, you need to extract the text (with tags) from the lines of dialogue.
 ```py
 ...
@@ -71,7 +71,7 @@ for sub in subs:
    parts = Subtitle.getParts(sub)
 ```
 
-### Get all information about subtitle with extras like language, size, etc.
+### Get all information about subtitle with extras like language, size, and others.
 ```py
 for sub in subs:
    infos = Subtitle.getSubInfos(sub)
