@@ -39,12 +39,20 @@ For getting the script info / styles / events (dialogues) section about your sub
 ```py
 for sub in subs:
    lines = open(sub, "r").readlines()
-   dialogues = Subtitle.getScriptInfos(lines)
+   scriptinfos = Subtitle.getScriptInfos(lines)
+```
+
+### Get styles about subtitle
+```py
+for sub in subs:
+   lines = open(sub, "r").readlines()
+   dialogues = Subtitle.getStyles(lines)
 ```
 
 ### Get dialogues about subtitle
 ```py
 for sub in subs:
+   lines = open(sub, "r").readlines()
    dialogues = Subtitle.getEvents(lines)
 ```
 
