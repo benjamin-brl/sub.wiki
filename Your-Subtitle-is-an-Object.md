@@ -48,7 +48,7 @@ for sub in subs:
 ```py
 for sub in subs:
    lines = open(sub, "r").readlines()
-   dialogues = Subtitle.getStyles(lines)
+   styles = Subtitle.getStyles(lines)
 ```
 [See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getstyles)
 
