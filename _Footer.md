@@ -1,1 +1,1 @@
-_What's up ?_
+_The difference between the junior and the senior, the senior doesn't write the docs_
