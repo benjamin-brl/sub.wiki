@@ -1,1 +1,1 @@
-[![](https://img.shields.io/badge/?logo=twitter&logoColor=white&color=blue)](https://x.com/BenjaminA2mains)
+[![](https://img.shields.io/badge/-?logo=twitter&logoColor=white&color=blue)](https://x.com/BenjaminA2mains)
