@@ -72,7 +72,32 @@ for sub in subs:
 ```
 
 ### Get all information about subtitle with extras like language, size, and others.
+|Script|Return
+|:---|:---
 ```py
 for sub in subs:
    infos = Subtitle.getSubInfos(sub)
+```
+|
+```json
+{
+   "name": "exemple"
+   "ext": ".ass"
+   "lang": {
+      "en": 0.6,
+      "fr": 0.3
+   }
+   ...
+   "parts": {
+      "Script Info": {
+         ...
+      },
+      "Styles": {
+         ...
+      },
+      "Events": {
+         ...
+      },
+   }
+}
 ```
