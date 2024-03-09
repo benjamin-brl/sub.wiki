@@ -14,7 +14,8 @@ pip install tkinter langdetect
 import Sub
 Subtitle = Sub()
 ```
-## Load your subtitle
+
+## Load your subtitles
 When you load your subtitles, the method `getSubs` return a tuple of string. Each string is the absolute path of the subtitle in question.
 So, either you declare a var of this tuple and work with, like that :
 ```py
@@ -30,4 +31,30 @@ or you use the var directly on the class like that :
 Subtitle.getSubs()
 for sub in Subtitle.subs:
    ...
+```
+
+## Getting information on the subtitle loaded
+### Get script info about subtitle
+For getting the script info section about your subtitle, you need to 
+```py
+for sub in subs:
+   dialogues = Subtitle.getScriptInfos(lines)
+```
+
+### Get dialogues about subtitle
+```py
+for sub in subs:
+   dialogues = Subtitle.getEvents(lines)
+```
+
+### Get all information about subtitle
+```py
+for sub in subs:
+   parts = Subtitle.getParts(sub)
+```
+
+### Get all information about subtitle with extras like language, size, etc.
+```py
+for sub in subs:
+   infos = Subtitle.getSubInfos(sub)
 ```
