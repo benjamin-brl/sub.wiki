@@ -7,7 +7,7 @@ Subtitle = Sub()
 for sub in Subtitle.getSubs():
    infos = Subtitle.getSubInfos(sub)
    # or
-   Parts = Subtitle.getParts(sub)
+   parts = Subtitle.getParts(sub)
    ...
 ```
 
@@ -53,7 +53,7 @@ ass_timecode = Convert.time2ASStc(std_timecode)
 # Convert in other format
 ## SRT
 ```py
-Convert.toSRT(Parts, dir, title)
+Convert.toSRT(parts, dir, title)
 # or
 Convert.toSRT(infos["parts"], dir, title)
 ```
