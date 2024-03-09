@@ -1,3 +1,8 @@
+# GetSubs
+```py
+('C:\Users\Benjamin\Documents\exemple.ass', 'E:\path\to\the\ass\files\another_exemple.ass', ...)
+```
+
 # GetSubInfos
 ```json
 {
