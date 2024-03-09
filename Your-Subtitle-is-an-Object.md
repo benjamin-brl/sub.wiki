@@ -32,6 +32,7 @@ Subtitle.getSubs()
 for sub in Subtitle.subs:
    ...
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getsubs)
 
 ## Getting information on the subtitle loaded
 ### Get script info about subtitle
@@ -41,6 +42,7 @@ for sub in subs:
    lines = open(sub, "r").readlines()
    scriptinfos = Subtitle.getScriptInfos(lines)
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getscriptinfos)
 
 ### Get styles about subtitle
 ```py
@@ -48,6 +50,7 @@ for sub in subs:
    lines = open(sub, "r").readlines()
    dialogues = Subtitle.getStyles(lines)
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getstyles)
 
 ### Get dialogues about subtitle
 ```py
@@ -55,6 +58,8 @@ for sub in subs:
    lines = open(sub, "r").readlines()
    dialogues = Subtitle.getEvents(lines)
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getevents)
+
 #### Get Tags on a dialogue line
 You can use a method call `getTags()`, but is not appropriate to use it directly, cause is automatically used in the method `getEvents()`.
 So if you want to use it, you need to extract the text (with tags) from the lines of dialogue.
@@ -63,6 +68,7 @@ So if you want to use it, you need to extract the text (with tags) from the line
 for line in lines:
    tags = Subtitle.getTags(line)
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#gettags)
 
 ### Get all information about subtitle
 This method is the combo of `getEvents()`, `getStyles()`, `getScriptInfos()`
@@ -70,6 +76,7 @@ This method is the combo of `getEvents()`, `getStyles()`, `getScriptInfos()`
 for sub in subs:
    parts = Subtitle.getParts(sub)
 ```
+[See what it returns >>](https://github.com/benjamin-brl/sub/wiki/Returns#getparts)
 
 ### Get all information about subtitle with extras like language, size, and others.
 ```py
