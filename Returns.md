@@ -1,9 +1,9 @@
-# GetSubs
+# getSubs
 ```py
 ('C:\Users\Benjamin\Documents\exemple.ass', 'E:\path\to\the\ass\files\another_exemple.ass', ...)
 ```
 
-# GetScriptInfos
+# getScriptInfos
 ```json
 {
    "Title": "Default Aegisub File",
@@ -16,7 +16,7 @@
 }
 ```
 
-# GetStyles
+# getStyles
 ```json
 {
    "Default": {
@@ -38,7 +38,7 @@
 }
 ```
 
-# GetEvents
+# getEvents
 ```json
 {
    "1": {
@@ -58,7 +58,7 @@
 }
 ```
 
-#getTags
+# getTags
 ```json
 {
    "u": 1,
@@ -91,7 +91,22 @@
 }
 ```
 
-# GetSubInfos
+# getParts
+```json
+{
+   "Script Info": {
+      ...
+   },
+   "Styles": {
+      ...
+   },
+   "Events": {
+      ...
+   }
+}
+```
+
+# getSubInfos
 ```json
 {
    "name": "exemple",
@@ -110,7 +125,7 @@
       },
       "Events": {
          ...
-      },
+      }
    }
 }
 ```
