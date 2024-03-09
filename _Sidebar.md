@@ -1,4 +1,4 @@
-<ul style="list-style:none">
+<ul>
 <li>
 <a href="https://x.com/BenjaminA2mains" target="_blank" ><img src="https://img.shields.io/badge/BenjaminA2mains-blue?logo=twitter&logoColor=white&color=blue" /></a>
 </li>
