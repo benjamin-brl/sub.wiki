@@ -57,3 +57,10 @@ Convert.toSRT(parts, dir, title)
 # or
 Convert.toSRT(infos["parts"], dir, title)
 ```
+
+## ASS
+```py
+Convert.toASS(parts, dir, title, dim)
+# or
+Convert.toASS(infos["parts"], dir, title, dim)
+```
