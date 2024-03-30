@@ -28,9 +28,13 @@
     "ScaleY": ["fscy", 100],
     "Spacing": ["fsp", 0],
     "Angle": ["frz", 0],
+    "BorderStyle": [None, 1],
     "Outline": ["bord", 2],
     "Shadow": ["shad", 2],
     "Alignment": ["an", 2],
+    "MarginL": [None, 20],
+    "MarginR": [None, 20],
+    "MarginV": [None, 20],
     "Encoding": ["fe", 1]
 }
 ```
